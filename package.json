@@ -1,9 +1,9 @@
 {
-  "name": "@teovilla/react-native-web-maps-root",
+  "name": "@teovilla/react-native-web-mapss",
   "version": "0.1.0",
   "description": "Cross platform maps for react & react-native",
   "main": "dist/commonjs/index",
-  "module": "dist/module/index",
+  "module": "src/index",
   "types": "dist/typescript/index.d.ts",
   "react-native": "src/index",
   "source": "src/index",
@@ -11,6 +11,7 @@
   "workspaces": {
     "packages": [
       "./packages/*",
+      "./example",
       "./docs"
     ]
   },
@@ -19,6 +20,7 @@
     "test": "turbo run test --filter @teovilla/*",
     "build": "turbo run build --filter @teovilla/*",
     "dev": "turbo run dev",
+    "example": "yarn --cwd example",
     "lib": "yarn --cwd packages/react-native-web-maps",
     "docs": "yarn --cwd docs",
     "prepare": "husky install",
