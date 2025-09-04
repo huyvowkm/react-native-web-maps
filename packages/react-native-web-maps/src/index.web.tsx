@@ -6,4 +6,6 @@ export { Polyline } from './components/polyline';
 export { Circle } from './components/circle';
 export { Geojson } from './components/geojson';
 
+export * from './components/provider-constants';
+export * from './components/region';
 export * from './components/marker-clusterer';

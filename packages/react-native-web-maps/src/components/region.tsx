@@ -1,0 +1,1 @@
+export { Region } from 'react-native-maps';
